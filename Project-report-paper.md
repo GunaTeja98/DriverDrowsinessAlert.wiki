@@ -14,7 +14,7 @@ In our everyday life we come across several bus accidents and car crashes, most 
 
 ##### 1. The system will detect a Face 
 When the car is in motion the system will be active. It will detect the face by the Computer Vision package OpenCV.  <br>
-##### 2.By using the haarcascade XML files
+##### 2. By using the haarcascade XML files
 The focus will be placed on designing a system that will accurately monitor the open or closed state of the driver’s eyes in real-time. By monitoring the eyes, it is believed that the symptoms of driver fatigue can be detected early enough to avoid a car accident.   <br>
 ##### 3. Blink Detection
 Detection of fatigue involves the observation of eye movements and blink patterns in a sequence of images of a face.   <br>
