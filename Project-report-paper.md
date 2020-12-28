@@ -1,6 +1,6 @@
 # Driver Drowsiness Detection using Machine Learning and Iris Detection Mechanism
 
-Authors: Venkata Guna Teja Siripurapu*, Vadapalli Surya Pramod, Sireesha Rodda <br>
+##### Authors: Venkata Guna Teja Siripurapu*, Vadapalli Surya Pramod, Sireesha Rodda <br>
 Department of Computer Science and Engineering, GITAM Institute of Technology, GITAM University, Visakhapatnam, India <br>
 -Corresponding author*: svgteja@gmail.com <br>
 
@@ -12,13 +12,13 @@ Keywords—Machine Learning, Eye Detection, Face Recognition, Speech driven, Win
 
 In our everyday life we come across several bus accidents and car crashes, most of them occurred due to driver’s fatigue. It is one of the major causes of accidents in the world. Based on the recent statistics estimate there were 1,200 deaths and 76,000 injuries annually, which can be attributed to fatigue-related crashes. To prevent them we have to build a detection system. The development of technologies for detecting or preventing drowsiness at the wheel is a major challenge in the field of accident avoidance systems. Because of the hazard that drowsiness presents on the road, methods need to be developed for counteracting its effects. The aim of this project is to develop a prototype drowsiness detection system.  <br>
 
-###### 1. The system will detect a Face 
+##### 1. The system will detect a Face 
 When the car is in motion the system will be active. It will detect the face by the Computer Vision package OpenCV.  <br>
-###### 2.By using the haarcascade XML files
+##### 2.By using the haarcascade XML files
 The focus will be placed on designing a system that will accurately monitor the open or closed state of the driver’s eyes in real-time. By monitoring the eyes, it is believed that the symptoms of driver fatigue can be detected early enough to avoid a car accident.   <br>
-###### 3. Blink Detection
+##### 3. Blink Detection
 Detection of fatigue involves the observation of eye movements and blink patterns in a sequence of images of a face.   <br>
-###### 4. Alert the driver
+##### 4. Alert the driver
 By a fixed alarm we can alert the driver. Until he returns to his active state the alarm will continue. After he opens his eyes the alarm will automatically stop.  <br>
 
 In this paper, the prevention of accidents caused by the driver’s fatigue can be stopped. The remainder of the paper is divided as follows: Section 2 contains the related work. Section 3 contains the methodology used. Section 4 contains the results and their analysis. Section 5 contains the conclusions and further extensions to the methodology.  <br>
