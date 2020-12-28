@@ -1,6 +1,6 @@
 # Driver Drowsiness Detection using Machine Learning and Iris Detection Mechanism
 
-Venkata Guna Teja Siripurapu*, Vadapalli Surya Pramod, D C Chinni Krishnudu, Sireesha Rodda <br>
+Authors: Venkata Guna Teja Siripurapu*, Vadapalli Surya Pramod, Sireesha Rodda <br>
 Department of Computer Science and Engineering, GITAM Institute of Technology, GITAM University, Visakhapatnam, India <br>
 -Corresponding author*: svgteja@gmail.com <br>
 
